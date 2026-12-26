@@ -1,0 +1,125 @@
+# New Zealand tracks for Assetto Corsa and Assetto Corsa EVO
+
+Two real New Zealand places at true scale, free, for the **original Assetto Corsa** and for **Assetto Corsa EVO**. Both are beta.
+
+| Track | Layouts | Length |
+|---|---|---|
+| **Scenic Drive NZ**: the road through the Waitakere Ranges, Auckland, from Titirangi to Don Buck Road | Whole road, whole road in reverse, Ranges (the thickest bush) | 28.5 km |
+| **Hampton Downs NZ**: Hampton Downs Motorsport Park, Waikato | Full circuit, National circuit | 3.8 km, 2.6 km |
+
+![Flying along Scenic Drive](pictures/scenic-drive-flyover.webp)
+
+*Scenic Drive from the air: a render made from the same survey data as the track. [Sharper video (MP4)](../../releases/latest/download/ScenicDriveNZ_flyover.mp4)*
+
+**Jump to:** [Pictures](#pictures) · [Which files do I need?](#which-files-do-i-need) · [Install: original Assetto Corsa](#install-original-assetto-corsa) · [Install: Assetto Corsa EVO](#install-assetto-corsa-evo) · [If it does not work](#if-it-does-not-work)
+
+## Pictures
+
+### Scenic Drive NZ
+
+![Scenic Drive running along the ridge, from the air](pictures/scenic-drive-from-the-air.jpg)
+
+| | |
+|---|---|
+| ![A 35 km/h bend with agapanthus beside the road](pictures/scenic-drive-bend.jpg) | ![Tree ferns on a bend](pictures/scenic-drive-tree-ferns.jpg) |
+| ![A tight bend beside a low concrete wall](pictures/scenic-drive-wall-bend.jpg) | ![The road through the Ranges, from the air](pictures/scenic-drive-ranges-from-the-air.jpg) |
+
+![Scenic Drive in Assetto Corsa EVO](pictures/scenic-drive-in-evo.jpg)
+
+*In the game: Assetto Corsa EVO.*
+
+### Hampton Downs NZ
+
+| | |
+|---|---|
+| ![The hairpin](pictures/hampton-downs-hairpin.jpg) | ![The footbridge](pictures/hampton-downs-bridge.jpg) |
+| ![The start grid](pictures/hampton-downs-grid.jpg) | ![The pit garages](pictures/hampton-downs-garages.jpg) |
+
+![Hampton Downs in Assetto Corsa EVO](pictures/hampton-downs-in-evo.jpg)
+
+*In the game: Assetto Corsa EVO.*
+
+The two pictures marked "In the game" are cropped from EVO itself. The others are Blender renders of the track models, so light, plants and grass look different in the games.
+
+## Which files do I need?
+
+All files are on the **[latest release page](../../releases/latest)**, under *Assets*. Pick your game and track:
+
+| Your game | Track | Download | Size |
+|---|---|---|---|
+| Original Assetto Corsa | Scenic Drive | **All three:** [part 1](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part1of3.zip), [part 2](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part2of3.zip), [part 3](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part3of3.zip) | 4.7 GB |
+| Original Assetto Corsa | Hampton Downs, both circuits | [HamptonDownsNZ_AssettoCorsa.zip](../../releases/latest/download/HamptonDownsNZ_AssettoCorsa.zip) | 0.3 GB |
+| Assetto Corsa EVO | Scenic Drive | [ScenicDriveNZ_EVO.zip](../../releases/latest/download/ScenicDriveNZ_EVO.zip) | 2.1 GB |
+| Assetto Corsa EVO | Hampton Downs, full circuit | [HamptonDownsNZ_EVO_full.zip](../../releases/latest/download/HamptonDownsNZ_EVO_full.zip) | 0.5 GB |
+| Assetto Corsa EVO | Hampton Downs, National circuit | [HamptonDownsNZ_EVO_national.zip](../../releases/latest/download/HamptonDownsNZ_EVO_national.zip) | 0.5 GB |
+
+The files for one game do not work in the other. Ignore *Source code* on the release page: it is only this page.
+
+## Install: original Assetto Corsa
+
+1. **Close the game.**
+2. **Open the game folder.** In Steam, right-click **Assetto Corsa**, then **Manage**, then **Browse local files**. You should see a folder called `content` and a file called `AssettoCorsa.exe`.
+3. **Unzip the download into that folder.** Right-click the zip, choose **Extract All**, and pick the game folder, the one that holds `content`, not `content` itself. Say **yes** if Windows asks about merging or replacing.
+4. **Scenic Drive only: do step 3 for all three parts,** into the same folder.
+5. **Check that it is in the right place.** These folders should now exist:
+   - Scenic Drive: `assettocorsa\content\tracks\scenic_drive_nz`
+   - Hampton Downs: `assettocorsa\content\tracks\hampton_downs_nz` and `assettocorsa\content\tracks\hampton_national`
+6. **Start the game** and pick **Scenic Drive**, **Hampton Downs NZ** or **Hampton Downs National** in the track list.
+
+**With [Content Manager](https://acstuff.ru/app/):** you can drag the Hampton Downs zip on to its window and press Install. Unzip Scenic Drive by hand as above, because it comes in three parts.
+
+**To remove a track,** delete its folder from `content\tracks`.
+
+## Install: Assetto Corsa EVO
+
+EVO has no mod folder for tracks, so a free tool puts them in: [ACECM](https://github.com/WhoaThatCombo/AC-evo-content-manager-). It is open source and not made by us.
+
+1. **Close EVO.**
+2. **Get ACECM.** Download `ACECM.zip` from [its releases page](https://github.com/WhoaThatCombo/AC-evo-content-manager-/releases/latest), unzip it and run `ACECM.exe`. It is not signed, so Windows may warn about an unknown publisher.
+3. **Let it find the game.** It looks for EVO's Steam folder the first time it starts. If it does not find it, set the folder under **Settings**.
+4. **Drop the track's zip on the ACECM window. Do not unzip it first.** Scenic Drive takes a few minutes.
+5. **Start EVO** and pick **Scenic Drive** or **Hampton Downs NZ** in the track list.
+
+ACECM adds the track to the game's own `content.kspkg` file and keeps a copy of the original first, so leave plenty of free disk space.
+
+**To remove a track,** delete it in ACECM's library.
+
+## If it does not work
+
+| Problem | Try this |
+|---|---|
+| Original game: the track is not in the list | Look for a folder inside a folder, such as `tracks\ScenicDriveNZ_AssettoCorsa_part1of3\content\tracks`. Move `scenic_drive_nz` up so that it sits directly in `content\tracks` |
+| Original game: Scenic Drive does not load, or parts of the road are missing | One of the three parts is missing. Unzip all three into the same game folder again |
+| EVO: the track was there and is gone | A game update, or Steam's *Verify integrity of game files*, takes added tracks out. Close EVO and drop the zip on ACECM again |
+| EVO: ACECM cannot install the track | Close EVO completely, and check that the drive has free space |
+| Anything else | Open an [issue](../../issues) with a screenshot, the game and the track |
+
+## What you need
+
+| | Disk space | Frame rate on our 12 GB card |
+|---|---|---|
+| Scenic Drive, original | 9 GB | About 60 with four cars. Loads in about 30 s |
+| Scenic Drive, EVO | 4 GB, plus ACECM's copy of the game file | Mostly 55 to 75 with five cars |
+| Hampton Downs, original | 0.7 GB | About 60. Loads in a few seconds |
+| Hampton Downs, EVO | 1 GB for each circuit, plus ACECM's copy | Over 100 |
+
+## Known rough spots
+
+- Scenic Drive: guard rails are placed by eye and may be 10 to 20 m out. Far trees look flat. Some side roads, plants, houses and signs are guesses.
+- Hampton Downs: some buildings and boards are placed by eye.
+- These are game tracks, not maps. Do not judge the real road by them, and keep to the speed limit on the real one.
+- EVO: the trackside cameras (F3) stay where they are instead of following the cars. The other cameras work.
+
+Found something wrong? Open an [issue](../../issues) with a screenshot and where it is.
+
+## Credits
+
+- Heights, laser points and aerial photos: sourced from the [LINZ Data Service](https://data.linz.govt.nz) and OpenTopography, licensed by Regional Software Holdings Limited, Auckland Council and Waikato Regional Council for reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed: thinned, smoothed, recoloured and turned into roads and land.
+- Scenic Drive road signs: Auckland Transport open data, CC BY 4.0. Pictures on the signs redrawn.
+- Roads, buildings and power poles: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, Open Database Licence.
+- Far land and cloud-free colour in the pictures and the flyover: Mapzen terrain tiles, and [Sentinel-2 cloudless 2016](https://s2maps.eu) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0.
+- Ground, bark, plant and sky pictures: [Poly Haven](https://polyhaven.com) and [ambientCG](https://ambientcg.com), CC0.
+
+Names and logos on signs belong to their owners and are there because the real places have them. Not made, approved or sponsored by Hampton Downs Motorsport Park, any company shown, Kunos Simulazioni, the councils, Auckland Transport or LINZ.
+
+Free to use and share. Please do not sell it.
