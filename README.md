@@ -11,7 +11,18 @@ Two real New Zealand places at true scale, free, for the **original Assetto Cors
 
 *Scenic Drive from the air: a render made from the same survey data as the track. [Sharper video (MP4)](../../releases/latest/download/ScenicDriveNZ_flyover.mp4)*
 
-**Jump to:** [Pictures](#pictures) · [Which files do I need?](#which-files-do-i-need) · [Install: original Assetto Corsa](#install-original-assetto-corsa) · [Install: Assetto Corsa EVO](#install-assetto-corsa-evo) · [If it does not work](#if-it-does-not-work)
+**Jump to:** [Videos](#videos) · [Pictures](#pictures) · [Which files do I need?](#which-files-do-i-need) · [Install: original Assetto Corsa](#install-original-assetto-corsa) · [Install: Assetto Corsa EVO](#install-assetto-corsa-evo) · [If it does not work](#if-it-does-not-work)
+
+## Videos
+
+Filmed in Assetto Corsa EVO, driven by the game's own driver. The red car is a McMurtry Spéirling, an electric car with a fan that sucks it to the road; it is our own model and not part of the downloads. Click a picture for the whole drive with sound (MP4, 1080p60).
+
+| | |
+|---|---|
+| [![Scenic Drive in the red fan car](pictures/scenic-drive-lap.webp)](../../releases/latest/download/ScenicDriveNZ_EVO_drive.mp4) | [![Hampton Downs, full circuit, in the red fan car](pictures/hampton-downs-lap.webp)](../../releases/latest/download/HamptonDownsNZ_EVO_lap.mp4) |
+| **Scenic Drive**: the whole road, 28.5 km in 8:36 | **Hampton Downs**: a lap of the full circuit, 1:21.8 |
+| [![Hampton Downs, National circuit, in the red fan car](pictures/hampton-national-lap.webp)](../../releases/latest/download/HamptonDownsNational_EVO_lap.mp4) |  |
+| **Hampton Downs National**: a lap, 0:54.8 |  |
 
 ## Pictures
 
