@@ -1,10 +1,11 @@
 # New Zealand tracks for Assetto Corsa and Assetto Corsa EVO
 
-Two real New Zealand places at true scale, free, for the **original Assetto Corsa** and for **Assetto Corsa EVO**. Both are beta.
+Three real New Zealand places at true scale, free, for the **original Assetto Corsa** and for **Assetto Corsa EVO**. All are beta.
 
 | Track | Layouts | Length |
 |---|---|---|
 | **Scenic Drive NZ**: the road through the Waitakere Ranges, Auckland, from Titirangi to Don Buck Road | Whole road, whole road in reverse, Ranges (the thickest bush) | 28.5 km |
+| **Titirangi to Piha**: over Scenic Drive and Piha Road to the west coast, with Lion Rock and a beach you can drive on | Whole road, whole road in reverse, Piha (the way down and the beachfront) | 27.3 km |
 | **Hampton Downs NZ**: Hampton Downs Motorsport Park, Waikato | Full circuit, National circuit | 3.8 km, 2.6 km |
 
 ![Flying along Scenic Drive](pictures/scenic-drive-flyover.webp)
@@ -19,10 +20,10 @@ Filmed in Assetto Corsa EVO, driven by the game's own driver. The red car is a M
 
 | | |
 |---|---|
-| [![Scenic Drive in the red fan car](pictures/scenic-drive-lap.webp)](../../releases/latest/download/ScenicDriveNZ_EVO_drive.mp4) | [![Hampton Downs, full circuit, in the red fan car](pictures/hampton-downs-lap.webp)](../../releases/latest/download/HamptonDownsNZ_EVO_lap.mp4) |
-| **Scenic Drive**: the whole road, 28.5 km in 8:36 | **Hampton Downs**: a lap of the full circuit, 1:21.8 |
-| [![Hampton Downs, National circuit, in the red fan car](pictures/hampton-national-lap.webp)](../../releases/latest/download/HamptonDownsNational_EVO_lap.mp4) |  |
-| **Hampton Downs National**: a lap, 0:54.8 |  |
+| [![Scenic Drive in the red fan car](pictures/scenic-drive-lap.webp)](../../releases/latest/download/ScenicDriveNZ_EVO_drive.mp4) | [![Titirangi to Piha in the red fan car](pictures/titirangi-piha-lap.webp)](../../releases/latest/download/TitirangiToPiha_EVO_drive.mp4) |
+| **Scenic Drive**: the whole road, 28.5 km in 8:36 | **Titirangi to Piha**: 27.3 km in 8:27 |
+| [![Hampton Downs, full circuit, in the red fan car](pictures/hampton-downs-lap.webp)](../../releases/latest/download/HamptonDownsNZ_EVO_lap.mp4) | [![Hampton Downs, National circuit, in the red fan car](pictures/hampton-national-lap.webp)](../../releases/latest/download/HamptonDownsNational_EVO_lap.mp4) |
+| **Hampton Downs**: a lap of the full circuit, 1:21.8 | **Hampton Downs National**: a lap, 0:54.8 |
 
 ## Pictures
 
@@ -39,6 +40,15 @@ Filmed in Assetto Corsa EVO, driven by the game's own driver. The red car is a M
 
 *In the game: Assetto Corsa EVO.*
 
+### Titirangi to Piha
+
+| | |
+|---|---|
+| ![Titirangi village, at the start](pictures/piha-1.jpg) | ![Piha Road on the way down](pictures/piha-2.jpg) |
+| ![The rock bank above Piha](pictures/piha-3.jpg) | ![Lion Rock from Piha](pictures/piha-4.jpg) |
+
+*In the game: Assetto Corsa EVO.*
+
 ### Hampton Downs NZ
 
 | | |
@@ -50,7 +60,7 @@ Filmed in Assetto Corsa EVO, driven by the game's own driver. The red car is a M
 
 *In the game: Assetto Corsa EVO.*
 
-The two pictures marked "In the game" are cropped from EVO itself. The others are Blender renders of the track models, so light, plants and grass look different in the games.
+The pictures marked "In the game" come from EVO itself. The others are Blender renders of the track models, so light, plants and grass look different in the games.
 
 ## Which files do I need?
 
@@ -59,8 +69,10 @@ All files are on the **[latest release page](../../releases/latest)**, under *As
 | Your game | Track | Download | Size |
 |---|---|---|---|
 | Original Assetto Corsa | Scenic Drive | **All three:** [part 1](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part1of3.zip), [part 2](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part2of3.zip), [part 3](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part3of3.zip) | 4.7 GB |
+| Original Assetto Corsa | Titirangi to Piha | **All four:** [part 1](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part1of4.zip), [part 2](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part2of4.zip), [part 3](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part3of4.zip), [part 4](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part4of4.zip) | 5.2 GB |
 | Original Assetto Corsa | Hampton Downs, both circuits | [HamptonDownsNZ_AssettoCorsa.zip](../../releases/latest/download/HamptonDownsNZ_AssettoCorsa.zip) | 0.3 GB |
 | Assetto Corsa EVO | Scenic Drive | [ScenicDriveNZ_EVO.zip](../../releases/latest/download/ScenicDriveNZ_EVO.zip) | 2.1 GB |
+| Assetto Corsa EVO | Titirangi to Piha | [TitirangiToPiha_EVO.zip](../../releases/latest/download/TitirangiToPiha_EVO.zip) | 2.1 GB |
 | Assetto Corsa EVO | Hampton Downs, full circuit | [HamptonDownsNZ_EVO_full.zip](../../releases/latest/download/HamptonDownsNZ_EVO_full.zip) | 0.5 GB |
 | Assetto Corsa EVO | Hampton Downs, National circuit | [HamptonDownsNZ_EVO_national.zip](../../releases/latest/download/HamptonDownsNZ_EVO_national.zip) | 0.5 GB |
 
@@ -71,13 +83,14 @@ The files for one game do not work in the other. Ignore *Source code* on the rel
 1. **Close the game.**
 2. **Open the game folder.** In Steam, right-click **Assetto Corsa**, then **Manage**, then **Browse local files**. You should see a folder called `content` and a file called `AssettoCorsa.exe`.
 3. **Unzip the download into that folder.** Right-click the zip, choose **Extract All**, and pick the game folder, the one that holds `content`, not `content` itself. Say **yes** if Windows asks about merging or replacing.
-4. **Scenic Drive only: do step 3 for all three parts,** into the same folder.
+4. **Scenic Drive and Titirangi to Piha: do step 3 for every part** (three and four), into the same folder.
 5. **Check that it is in the right place.** These folders should now exist:
    - Scenic Drive: `assettocorsa\content\tracks\scenic_drive_nz`
+   - Titirangi to Piha: `assettocorsa\content\tracks\titirangi_piha`
    - Hampton Downs: `assettocorsa\content\tracks\hampton_downs_nz` and `assettocorsa\content\tracks\hampton_national`
-6. **Start the game** and pick **Scenic Drive**, **Hampton Downs NZ** or **Hampton Downs National** in the track list.
+6. **Start the game** and pick **Scenic Drive**, **Titirangi to Piha**, **Hampton Downs NZ** or **Hampton Downs National** in the track list.
 
-**With [Content Manager](https://acstuff.ru/app/):** you can drag the Hampton Downs zip on to its window and press Install. Unzip Scenic Drive by hand as above, because it comes in three parts.
+**With [Content Manager](https://acstuff.ru/app/):** you can drag the Hampton Downs zip on to its window and press Install. Unzip Scenic Drive and Titirangi to Piha by hand as above, because they come in parts.
 
 **To remove a track,** delete its folder from `content\tracks`.
 
@@ -88,8 +101,8 @@ EVO has no mod folder for tracks, so a free tool puts them in: [ACECM](https://g
 1. **Close EVO.**
 2. **Get ACECM 2.2.3 or newer.** Older versions do not take these tracks. Download `ACECM.zip` from [its releases page](https://github.com/WhoaThatCombo/AC-evo-content-manager-/releases/latest), unzip it and run `ACECM.exe`. It is not signed, so Windows may warn about an unknown publisher.
 3. **Let it find the game.** It looks for EVO's Steam folder the first time it starts. If it does not find it, set the folder under **Settings**.
-4. **Drop the track's zip on the ACECM window. Do not unzip it first.** Scenic Drive takes a few minutes.
-5. **Start EVO** and pick **Scenic Drive** or **Hampton Downs NZ** in the track list.
+4. **Drop the track's zip on the ACECM window. Do not unzip it first.** Scenic Drive and Titirangi to Piha take a few minutes.
+5. **Start EVO** and pick **Scenic Drive**, **Titirangi to Piha** or **Hampton Downs NZ** in the track list.
 
 ACECM adds the track to the game's own `content.kspkg` file and keeps a copy of the original first, so leave plenty of free disk space.
 
@@ -101,7 +114,7 @@ ACECM adds the track to the game's own `content.kspkg` file and keeps a copy of 
 |---|---|
 | EVO: you downloaded a track before 30 December 2026 and it did not install | Those zips lacked a small file that ACECM needs. Download the track again |
 | Original game: the track is not in the list | Look for a folder inside a folder, such as `tracks\ScenicDriveNZ_AssettoCorsa_part1of3\content\tracks`. Move `scenic_drive_nz` up so that it sits directly in `content\tracks` |
-| Original game: Scenic Drive does not load, or parts of the road are missing | One of the three parts is missing. Unzip all three into the same game folder again |
+| Original game: Scenic Drive or Titirangi to Piha does not load, or parts of the road are missing | One of the parts is missing. Unzip all of them into the same game folder again |
 | EVO: the track was there and is gone | A game update, or Steam's *Verify integrity of game files*, takes added tracks out. Close EVO and drop the zip on ACECM again |
 | EVO: ACECM cannot install the track | Close EVO completely, and check that the drive has free space |
 | Anything else | Open an [issue](../../issues) with a screenshot, the game and the track |
@@ -112,12 +125,15 @@ ACECM adds the track to the game's own `content.kspkg` file and keeps a copy of 
 |---|---|---|
 | Scenic Drive, original | 9 GB | About 60 with four cars. Loads in about 30 s |
 | Scenic Drive, EVO | 4 GB, plus ACECM's copy of the game file | Mostly 55 to 75 with five cars |
+| Titirangi to Piha, original | 10 GB | Mostly 52 to 60 with three cars at 1440p |
+| Titirangi to Piha, EVO | 5 GB, plus ACECM's copy | 50 to 60 with one car at 1440p, DLSS Quality |
 | Hampton Downs, original | 0.7 GB | About 60. Loads in a few seconds |
 | Hampton Downs, EVO | 1 GB for each circuit, plus ACECM's copy | Over 100 |
 
 ## Known rough spots
 
 - Scenic Drive: guard rails are placed by eye and may be 10 to 20 m out. Far trees look flat. Some side roads, plants, houses and signs are guesses.
+- Titirangi to Piha: guard rails, banks and plants are placed by eye, to about 10 to 20 m on Piha Road and closer at Piha. Houses, shops and parked cars are plain made-up shapes. Trees far away look flat. The surf does not move. Do not drive on the real beach.
 - Hampton Downs: some buildings and boards are placed by eye.
 - These are game tracks, not maps. Do not judge the real road by them, and keep to the speed limit on the real one.
 - EVO: the small map picture in the track menu is empty.
@@ -128,11 +144,11 @@ Found something wrong? Open an [issue](../../issues) with a screenshot and where
 ## Credits
 
 - Heights, laser points and aerial photos: sourced from the [LINZ Data Service](https://data.linz.govt.nz) and OpenTopography, licensed by Regional Software Holdings Limited, Auckland Council and Waikato Regional Council for reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed: thinned, smoothed, recoloured and turned into roads and land.
-- Scenic Drive road signs: Auckland Transport open data, CC BY 4.0. Pictures on the signs redrawn.
+- Road signs on Scenic Drive and Piha Road: Auckland Transport open data, CC BY 4.0. Pictures on the signs redrawn.
 - Roads, buildings and power poles: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, Open Database Licence.
 - Far land and cloud-free colour in the pictures and the flyover: Mapzen terrain tiles, and [Sentinel-2 cloudless 2016](https://s2maps.eu) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0.
 - Ground, bark, plant and sky pictures: [Poly Haven](https://polyhaven.com) and [ambientCG](https://ambientcg.com), CC0.
 
-Names and logos on signs belong to their owners and are there because the real places have them. Not made, approved or sponsored by Hampton Downs Motorsport Park, any company shown, Kunos Simulazioni, the councils, Auckland Transport or LINZ.
+Names and logos on signs belong to their owners and are there because the real places have them. Not made, approved or sponsored by Hampton Downs Motorsport Park, any company shown, McMurtry Automotive, Kunos Simulazioni, the councils, Auckland Transport or LINZ.
 
 Free to use and share. Please do not sell it.
