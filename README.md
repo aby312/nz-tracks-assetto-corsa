@@ -86,7 +86,7 @@ The files for one game do not work in the other. Ignore *Source code* on the rel
 EVO has no mod folder for tracks, so a free tool puts them in: [ACECM](https://github.com/WhoaThatCombo/AC-evo-content-manager-). It is open source and not made by us.
 
 1. **Close EVO.**
-2. **Get ACECM.** Download `ACECM.zip` from [its releases page](https://github.com/WhoaThatCombo/AC-evo-content-manager-/releases/latest), unzip it and run `ACECM.exe`. It is not signed, so Windows may warn about an unknown publisher.
+2. **Get ACECM 2.2.3 or newer.** Older versions do not take these tracks. Download `ACECM.zip` from [its releases page](https://github.com/WhoaThatCombo/AC-evo-content-manager-/releases/latest), unzip it and run `ACECM.exe`. It is not signed, so Windows may warn about an unknown publisher.
 3. **Let it find the game.** It looks for EVO's Steam folder the first time it starts. If it does not find it, set the folder under **Settings**.
 4. **Drop the track's zip on the ACECM window. Do not unzip it first.** Scenic Drive takes a few minutes.
 5. **Start EVO** and pick **Scenic Drive** or **Hampton Downs NZ** in the track list.
@@ -99,6 +99,7 @@ ACECM adds the track to the game's own `content.kspkg` file and keeps a copy of 
 
 | Problem | Try this |
 |---|---|
+| EVO: you downloaded a track before 30 December 2026 and it did not install | Those zips lacked a small file that ACECM needs. Download the track again |
 | Original game: the track is not in the list | Look for a folder inside a folder, such as `tracks\ScenicDriveNZ_AssettoCorsa_part1of3\content\tracks`. Move `scenic_drive_nz` up so that it sits directly in `content\tracks` |
 | Original game: Scenic Drive does not load, or parts of the road are missing | One of the three parts is missing. Unzip all three into the same game folder again |
 | EVO: the track was there and is gone | A game update, or Steam's *Verify integrity of game files*, takes added tracks out. Close EVO and drop the zip on ACECM again |
@@ -119,6 +120,7 @@ ACECM adds the track to the game's own `content.kspkg` file and keeps a copy of 
 - Scenic Drive: guard rails are placed by eye and may be 10 to 20 m out. Far trees look flat. Some side roads, plants, houses and signs are guesses.
 - Hampton Downs: some buildings and boards are placed by eye.
 - These are game tracks, not maps. Do not judge the real road by them, and keep to the speed limit on the real one.
+- EVO: the small map picture in the track menu is empty.
 - EVO: the trackside cameras (F3) stay where they are instead of following the cars. The other cameras work.
 
 Found something wrong? Open an [issue](../../issues) with a screenshot and where it is.
