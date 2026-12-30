@@ -14,6 +14,18 @@ Three real New Zealand places at true scale, free, for the **original Assetto Co
 
 **Jump to:** [Videos](#videos) · [Pictures](#pictures) · [Which files do I need?](#which-files-do-i-need) · [Install: original Assetto Corsa](#install-original-assetto-corsa) · [Install: Assetto Corsa EVO](#install-assetto-corsa-evo) · [If it does not work](#if-it-does-not-work)
 
+## New on 30 December 2026
+
+New versions of **Scenic Drive** and **Titirangi to Piha** for Assetto Corsa EVO:
+
+- You can leave the road at car parks, lay-bys, driveways, side roads and clear ground, and paving there grips like the road. The unseen walls now stand only where trees are close.
+- A car that runs wide no longer stops dead at the end of a guard rail.
+- The bush beside the road is closer to the real one: grass verges where there are any, fewer lone tree ferns, ferns that lie along the banks.
+- Scenic Drive: both ends of the road are closed off (there was a hole behind each), Titirangi village has more detail, and the hills have thicker bush.
+- Titirangi to Piha: pohutukawa in flower, better parked cars, and bare ground near the end of the road planted.
+
+To update, drop the new zip on ACECM. The original Assetto Corsa versions are still the older ones.
+
 ## Videos
 
 Filmed in Assetto Corsa EVO, driven by the game's own driver. The red car is a McMurtry Spéirling, an electric car with a fan that sucks it to the road; it is our own model and not part of the downloads. Click a picture for the whole drive with sound (MP4, 1080p60).
@@ -132,11 +144,11 @@ ACECM adds the track to the game's own `content.kspkg` file and keeps a copy of 
 
 ## Known rough spots
 
-- Scenic Drive: guard rails are placed by eye and may be 10 to 20 m out. Far trees look flat. Some side roads, plants, houses and signs are guesses.
-- Titirangi to Piha: guard rails, banks and plants are placed by eye, to about 10 to 20 m on Piha Road and closer at Piha. Houses, shops and parked cars are plain made-up shapes. Trees far away look flat. The surf does not move. Do not drive on the real beach.
+- Scenic Drive: most guard rails are within about 5 m of the real ones, a few are further out. Far trees look flat. Some side roads, plants, houses and signs are guesses.
+- Titirangi to Piha: most guard rails are within about 5 m of the real ones, a few are further out. Banks and plants are placed by eye. Houses, shops and parked cars are plain made-up shapes. Trees far away look flat. The surf does not move. Do not drive on the real beach.
 - Hampton Downs: some buildings and boards are placed by eye.
 - These are game tracks, not maps. Do not judge the real road by them, and keep to the speed limit on the real one.
-- EVO: the small map picture in the track menu is empty.
+- EVO: after an install with ACECM the track menu shows no map and no photo. To get them, close EVO, open the track's zip, go into its `ui` folder and copy the `uiresources` folder from there into `Saved Games\ACE\mods`.
 - EVO: the trackside cameras (F3) stay where they are instead of following the cars. The other cameras work.
 
 Found something wrong? Open an [issue](../../issues) with a screenshot and where it is.
