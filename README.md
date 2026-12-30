@@ -154,7 +154,7 @@ On my 12 GB GPU:
 
 * **Scenic Drive and Piha:** invisible walls beside the road keep you on it. In the original game you can still hit the end of one by car parks and driveways. Guardrails are within about 5 m of the real ones. Distant trees are flat, and some side roads, houses, plants and signs are approximated. On Piha Rd the banks and roadside plants are placed by eye, and about 11 warning signs are missing.
 * **Ohakune:** signs, rails and the concrete barrier are placed from films of the real road, to about 15 m. You can't see Mt Taranaki, as the game stops drawing at about 28 km. Leave view distance on Ultra.
-* **Hampton Downs:** there is a hole in the road just past the pit exit, on both circuits and in both games. Start from the grid for now, a fix is on the way. Some trackside buildings and sponsor boards are placed by eye.
+* **Hampton Downs:** some trackside buildings and sponsor boards are placed by eye.
 * **AC EVO:** the short Ranges and Piha layouts have no trackside cameras (`F3`).
 
 Spot a bug or a weird bump? Open an [issue](../../issues) with a screenshot and rough location.
