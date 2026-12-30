@@ -41,6 +41,10 @@ Filmed in Assetto Corsa EVO, driven by the game's own driver. The red car is a M
 | [![Hampton Downs, full circuit, in the red fan car](pictures/hampton-downs-lap.webp)](../../releases/latest/download/HamptonDownsNZ_EVO_lap.mp4) | [![Hampton Downs, National circuit, in the red fan car](pictures/hampton-national-lap.webp)](../../releases/latest/download/HamptonDownsNational_EVO_lap.mp4) |
 | **Hampton Downs**: a lap of the full circuit, 1:21.8 | **Hampton Downs National**: a lap, 0:54.8 |
 
+[![Ohakune Mountain Road in the red fan car](pictures/ohakune-lap.webp)](../../releases/latest/download/OhakuneMountainRoad_EVO_drive.mp4)
+
+**Ohakune Mountain Road**: from the forest to the ski field, 15.9 km in 4:29
+
 ## Pictures
 
 ### Scenic Drive NZ
@@ -71,8 +75,8 @@ Filmed in Assetto Corsa EVO, driven by the game's own driver. The red car is a M
 
 | | |
 |---|---|
-| ![The road through the forest](pictures/ohakune-2.jpg) | ![Above the bush line](pictures/ohakune-3.jpg) |
-| ![The plain from the upper road](pictures/ohakune-4.jpg) | ![The ski field at the top](pictures/ohakune-5.jpg) |
+| ![Leaving the forest, with the plain behind](pictures/ohakune-2.jpg) | ![The long concrete barrier near the top](pictures/ohakune-3.jpg) |
+| ![The end of the forest, with Ruapehu ahead](pictures/ohakune-4.jpg) | ![A bend among the boulders](pictures/ohakune-5.jpg) |
 
 *In the game: Assetto Corsa EVO.*
 
