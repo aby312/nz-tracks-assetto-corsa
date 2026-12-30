@@ -14,7 +14,7 @@ True-scale New Zealand mods I've built from LINZ survey data for **Assetto Corsa
 
 *Flyover render built from the same LINZ survey data. [Higher-res MP4](../../releases/latest/download/ScenicDriveNZ_flyover.mp4)*
 
-**31 December 2026:** Spaghetti Junction is new, as an alpha for EVO. All the other EVO tracks have new versions with working trackside cameras (`F3`), so if you got yours before today, grab them again.
+**31 December 2026:** Spaghetti Junction is new, as an alpha for EVO. All the other EVO tracks have new versions with working trackside cameras (`F3`), and Hampton Downs has a new version for both games. If you got yours before today, grab them again.
 
 Jump to: [Videos](#videos) · [Screenshots](#screenshots) · [Downloads](#downloads) · [Install: Assetto Corsa](#install-assetto-corsa) · [Install: Assetto Corsa EVO](#install-assetto-corsa-evo) · [Troubleshooting](#troubleshooting)
 
@@ -87,7 +87,7 @@ Click a file, or grab them from the **[latest release](../../releases/latest)** 
 |---|---|---|---|
 | Assetto Corsa | Scenic Drive | All 4 parts: [part 1](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part1of4.zip), [part 2](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part2of4.zip), [part 3](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part3of4.zip), [part 4](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part4of4.zip) | 4.9 GB |
 | Assetto Corsa | Titirangi to Piha | All 4 parts: [part 1](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part1of4.zip), [part 2](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part2of4.zip), [part 3](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part3of4.zip), [part 4](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part4of4.zip) | 5.4 GB |
-| Assetto Corsa | Hampton Downs (both layouts) | [HamptonDownsNZ_AssettoCorsa.zip](../../releases/latest/download/HamptonDownsNZ_AssettoCorsa.zip) | 0.3 GB |
+| Assetto Corsa | Hampton Downs (both layouts) | [HamptonDownsNZ_AssettoCorsa.zip](../../releases/latest/download/HamptonDownsNZ_AssettoCorsa.zip) | 0.4 GB |
 | Assetto Corsa EVO | Scenic Drive | [ScenicDriveNZ_EVO.zip](../../releases/latest/download/ScenicDriveNZ_EVO.zip) | 2.1 GB |
 | Assetto Corsa EVO | Titirangi to Piha | [TitirangiToPiha_EVO.zip](../../releases/latest/download/TitirangiToPiha_EVO.zip) | 2.1 GB |
 | Assetto Corsa EVO | Ohakune Mountain Road | [OhakuneMountainRoad_EVO.zip](../../releases/latest/download/OhakuneMountainRoad_EVO.zip) | 1.4 GB |
