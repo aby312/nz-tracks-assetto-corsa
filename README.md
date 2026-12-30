@@ -13,7 +13,7 @@ True-scale New Zealand mods I've built from LINZ survey data for **Assetto Corsa
 
 *Flyover render built from the same LINZ survey data. [Higher-res MP4](../../releases/latest/download/ScenicDriveNZ_flyover.mp4)*
 
-**30 December 2026:** Ohakune is new, and Scenic Drive and Piha are updated for both games. If you got any of those three before 11 pm that day, grab them again.
+**31 December 2026:** new EVO versions of Scenic Drive, Piha and Hampton Downs, with working trackside cameras (`F3`). If you got yours before today, grab them again.
 
 Jump to: [Videos](#videos) · [Screenshots](#screenshots) · [Downloads](#downloads) · [Install: Assetto Corsa](#install-assetto-corsa) · [Install: Assetto Corsa EVO](#install-assetto-corsa-evo) · [Troubleshooting](#troubleshooting)
 
@@ -90,8 +90,8 @@ Click a file, or grab them from the **[latest release](../../releases/latest)** 
 | Assetto Corsa EVO | Scenic Drive | [ScenicDriveNZ_EVO.zip](../../releases/latest/download/ScenicDriveNZ_EVO.zip) | 2.1 GB |
 | Assetto Corsa EVO | Titirangi to Piha | [TitirangiToPiha_EVO.zip](../../releases/latest/download/TitirangiToPiha_EVO.zip) | 2.1 GB |
 | Assetto Corsa EVO | Ohakune Mountain Road | [OhakuneMountainRoad_EVO.zip](../../releases/latest/download/OhakuneMountainRoad_EVO.zip) | 1.4 GB |
-| Assetto Corsa EVO | Hampton Downs (Full) | [HamptonDownsNZ_EVO_full.zip](../../releases/latest/download/HamptonDownsNZ_EVO_full.zip) | 0.5 GB |
-| Assetto Corsa EVO | Hampton Downs (National) | [HamptonDownsNZ_EVO_national.zip](../../releases/latest/download/HamptonDownsNZ_EVO_national.zip) | 0.5 GB |
+| Assetto Corsa EVO | Hampton Downs (Full) | [HamptonDownsNZ_EVO_full.zip](../../releases/latest/download/HamptonDownsNZ_EVO_full.zip) | 0.6 GB |
+| Assetto Corsa EVO | Hampton Downs (National) | [HamptonDownsNZ_EVO_national.zip](../../releases/latest/download/HamptonDownsNZ_EVO_national.zip) | 0.6 GB |
 
 AC and AC EVO builds aren't interchangeable. Ignore the `Source code` zips on the release page, they're just this page.
 
@@ -152,10 +152,10 @@ On my 12 GB GPU:
 
 ## Known Issues
 
-* **Scenic Drive and Piha:** by car parks and driveways you can hit the end of an invisible wall if you're half off the road. Most guardrails are within about 5 m of the real ones, a few are further out. Distant trees are flat, and some side roads, houses, plants and signs are approximated. On Piha Rd the banks and roadside plants are placed by eye.
+* **Scenic Drive and Piha:** invisible walls beside the road keep you on it. In the original game you can still hit the end of one by car parks and driveways. Guardrails are within about 5 m of the real ones. Distant trees are flat, and some side roads, houses, plants and signs are approximated. On Piha Rd the banks and roadside plants are placed by eye, and about 11 warning signs are missing.
 * **Ohakune:** signs, rails and the concrete barrier are placed from films of the real road, to about 15 m. You can't see Mt Taranaki, as the game stops drawing at about 28 km. Leave view distance on Ultra.
 * **Hampton Downs:** some trackside buildings and sponsor boards are placed by eye.
-* **AC EVO:** trackside cameras (`F3`) are static instead of following the car, except on Ohakune. All other cameras work normally.
+* **AC EVO:** the short Ranges and Piha layouts have no trackside cameras (`F3`).
 
 Spot a bug or a weird bump? Open an [issue](../../issues) with a screenshot and rough location.
 
