@@ -6,7 +6,7 @@ True-scale New Zealand mods I've built from LINZ survey data for **Assetto Corsa
 |---|---|---|---|
 | **Scenic Drive NZ**: Waitākere Ranges, Auckland (Titirangi to Don Buck Rd) | Full road, Reverse, Ranges (bush section) | 28.5 km | AC, EVO |
 | **Titirangi to Piha**: Scenic Drive and Piha Rd to the west coast | Full road, Reverse, Piha (the way down and the beachfront) | 27.3 km | AC, EVO |
-| **Ohakune Mountain Road**: up Mt Ruapehu to the Tūroa ski field | Uphill, Downhill, Alpine (the open top section) | 15.9 km | EVO |
+| **Ohakune Mountain Road**: up Mt Ruapehu to the Tūroa ski field | Uphill, Downhill, Alpine (the open top section) | 15.9 km | AC, EVO |
 | **Hampton Downs NZ**: Hampton Downs Motorsport Park, Waikato | Full circuit, National circuit | 3.8 km, 2.6 km | AC, EVO |
 | **Spaghetti Junction (alpha)**: Auckland's motorway junction, every ramp and tunnel | Freeroam, Grafton Drift | 46 km of road, 1 km drift loop | AC, EVO |
 
@@ -14,7 +14,7 @@ True-scale New Zealand mods I've built from LINZ survey data for **Assetto Corsa
 
 *Flyover render built from the same LINZ survey data. [Higher-res MP4](../../releases/latest/download/ScenicDriveNZ_flyover.mp4)*
 
-**31 December 2026:** Spaghetti Junction is new, as an alpha for both games. All the other EVO tracks have new versions with working trackside cameras (`F3`), and Hampton Downs has a new version for both games. If you got yours before today, grab them again.
+**31 December 2026:** Spaghetti Junction is new, as an alpha for both games, and Ohakune is now out for the original Assetto Corsa too. All the other EVO tracks have new versions with working trackside cameras (`F3`), and Hampton Downs has a new version for both games. If you got yours before today, grab them again.
 
 Jump to: [Videos](#videos) · [Screenshots](#screenshots) · [Downloads](#downloads) · [Install: Assetto Corsa](#install-assetto-corsa) · [Install: Assetto Corsa EVO](#install-assetto-corsa-evo) · [Troubleshooting](#troubleshooting)
 
@@ -87,6 +87,7 @@ Click a file, or grab them from the **[latest release](../../releases/latest)** 
 |---|---|---|---|
 | Assetto Corsa | Scenic Drive | All 4 parts: [part 1](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part1of4.zip), [part 2](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part2of4.zip), [part 3](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part3of4.zip), [part 4](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part4of4.zip) | 4.9 GB |
 | Assetto Corsa | Titirangi to Piha | All 4 parts: [part 1](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part1of4.zip), [part 2](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part2of4.zip), [part 3](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part3of4.zip), [part 4](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part4of4.zip) | 5.4 GB |
+| Assetto Corsa | Ohakune Mountain Road | All 3 parts: [part 1](../../releases/latest/download/OhakuneMountainRoad_AssettoCorsa_part1of3.zip), [part 2](../../releases/latest/download/OhakuneMountainRoad_AssettoCorsa_part2of3.zip), [part 3](../../releases/latest/download/OhakuneMountainRoad_AssettoCorsa_part3of3.zip) | 3.2 GB |
 | Assetto Corsa | Hampton Downs (both layouts) | [HamptonDownsNZ_AssettoCorsa.zip](../../releases/latest/download/HamptonDownsNZ_AssettoCorsa.zip) | 0.4 GB |
 | Assetto Corsa | Spaghetti Junction (alpha, both layouts) | [SpaghettiJunctionNZ_AssettoCorsa.zip](../../releases/latest/download/SpaghettiJunctionNZ_AssettoCorsa.zip) | 0.2 GB |
 | Assetto Corsa EVO | Scenic Drive | [ScenicDriveNZ_EVO.zip](../../releases/latest/download/ScenicDriveNZ_EVO.zip) | 2.1 GB |
@@ -103,15 +104,16 @@ AC and AC EVO builds aren't interchangeable. Ignore the `Source code` zips on th
 1. Close the game.
 2. Open your Assetto Corsa install folder (in Steam: right-click **Assetto Corsa** → **Manage** → **Browse local files**). You should see `AssettoCorsa.exe` and a `content` folder.
 3. Extract the zip straight into that folder, not inside `content`. Click **Yes** if Windows asks to merge or replace files.
-4. **Scenic Drive and Piha:** repeat step 3 for all four parts, into the same folder.
+4. **Scenic Drive, Piha and Ohakune:** repeat step 3 for every part, into the same folder.
 5. Check the folder paths:
    * Scenic Drive: `assettocorsa\content\tracks\scenic_drive_nz`
    * Titirangi to Piha: `assettocorsa\content\tracks\titirangi_piha`
+   * Ohakune: `assettocorsa\content\tracks\ohakune_turoa`
    * Hampton Downs: `assettocorsa\content\tracks\hampton_downs_nz` and `assettocorsa\content\tracks\hampton_national`
    * Spaghetti Junction: `assettocorsa\content\tracks\spaghetti_nz`
 6. Launch the game and pick the track.
 
-**Using Content Manager?** Drag the Hampton Downs or Spaghetti Junction zip onto the CM window and hit Install. Extract the other two by hand as above, since they come in parts.
+**Using Content Manager?** Drag the Hampton Downs or Spaghetti Junction zip onto the CM window and hit Install. Extract the others by hand as above, since they come in parts.
 
 **To uninstall:** delete the track folder from `content\tracks`.
 
@@ -134,7 +136,7 @@ AC EVO doesn't have a mods folder for tracks yet, so you'll need **[ACECM](https
 | Problem | Fix |
 |---|---|
 | **AC:** Track doesn't show up in the list | Check for double-nested folders (e.g. `tracks\ScenicDriveNZ_AssettoCorsa_part1of4\content\tracks`). Move `scenic_drive_nz` directly into `content\tracks`. |
-| **AC:** Scenic Drive or Piha won't load, or bits are missing | One of the four parts didn't extract properly. Extract all four into the game folder again. |
+| **AC:** Scenic Drive, Piha or Ohakune won't load, or bits are missing | One of the parts didn't extract properly. Extract all of them into the game folder again. |
 | **EVO:** Track disappeared | A game update or Steam's *Verify integrity of game files* resets `content.kspkg`. Close EVO and drop the zip into ACECM again. |
 | **EVO:** ACECM fails to install | Make sure EVO is fully closed and check free disk space for the backup. |
 | **EVO:** No map or photo in the track menu | Copy the `uiresources` folder from the zip's `ui` folder into `Saved Games\ACE\mods`. |
@@ -150,6 +152,7 @@ On my 12 GB GPU:
 | Scenic Drive (EVO) | 4 GB + ACECM backup | 55–75 FPS (5 cars) |
 | Titirangi to Piha (AC) | 10 GB | 52–60 FPS (3 cars, 1440p) |
 | Titirangi to Piha (EVO) | 5 GB + ACECM backup | 50–60 FPS (1440p, DLSS Quality) |
+| Ohakune (AC) | 5 GB | ~60 FPS (11 cars) |
 | Ohakune (EVO) | 2.7 GB + ACECM backup | ~60 FPS, lower on trackside cameras in the forest |
 | Hampton Downs (AC) | 0.7 GB | ~60 FPS, loads in a few seconds |
 | Hampton Downs (EVO) | 1 GB per layout + ACECM backup | 100+ FPS |
