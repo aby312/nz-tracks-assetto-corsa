@@ -13,7 +13,7 @@ True-scale New Zealand mods I've built from LINZ survey data for **Assetto Corsa
 
 *Flyover render built from the same LINZ survey data. [Higher-res MP4](../../releases/latest/download/ScenicDriveNZ_flyover.mp4)*
 
-**31 December 2026:** new EVO versions of Scenic Drive, Piha and Hampton Downs, with working trackside cameras (`F3`). If you got yours before today, grab them again.
+**31 December 2026:** new EVO versions of all the tracks, with working trackside cameras (`F3`). If you got yours before today, grab them again.
 
 Jump to: [Videos](#videos) · [Screenshots](#screenshots) · [Downloads](#downloads) · [Install: Assetto Corsa](#install-assetto-corsa) · [Install: Assetto Corsa EVO](#install-assetto-corsa-evo) · [Troubleshooting](#troubleshooting)
 
