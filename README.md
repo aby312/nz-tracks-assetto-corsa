@@ -19,15 +19,16 @@ Four real New Zealand places at true scale, free, for **Assetto Corsa EVO** and,
 
 **A new track: Ohakune Mountain Road**, for Assetto Corsa EVO: out of the forest and up to the ski field, with Ruapehu ahead of you and, on the way down, the plain below. (Download it again if you got it before 21:30 on 30 December: the first file had dark ribbons in the sky near the start.)
 
-New versions of **Scenic Drive** and **Titirangi to Piha** for Assetto Corsa EVO:
+New versions of **Scenic Drive** and **Titirangi to Piha**, for both games:
 
 - You can leave the road at car parks, lay-bys, driveways, side roads and clear ground, and paving there grips like the road. The unseen walls now stand only where trees are close.
-- A car that runs wide no longer stops dead at the end of a guard rail.
+- A car that runs wide no longer stops dead at the end of a guard rail, nor at three unseen walls on Scenic Drive between Titirangi and the turn-off to Piha, the stretch both tracks share.
+- A road sign that stood in the lane at the Titirangi roundabout is gone.
 - The bush beside the road is closer to the real one: grass verges where there are any, fewer lone tree ferns, ferns that lie along the banks.
 - Scenic Drive: both ends of the road are closed off (there was a hole behind each), Titirangi village has more detail, and the hills have thicker bush.
 - Titirangi to Piha: pohutukawa in flower, better parked cars, and bare ground near the end of the road planted.
 
-To update, drop the new zip on ACECM. The original Assetto Corsa versions are still the older ones.
+To update, download the track again. In the original game, unzip **every part** over the old folder and say yes to replacing the files. In EVO, drop the new zip on ACECM. If you got the EVO versions before 22:20 on 30 December, download them again: the three walls and the sign were still there.
 
 ## Videos
 
@@ -94,8 +95,8 @@ All files are on the **[latest release page](../../releases/latest)**, under *As
 
 | Your game | Track | Download | Size |
 |---|---|---|---|
-| Original Assetto Corsa | Scenic Drive | **All three:** [part 1](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part1of3.zip), [part 2](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part2of3.zip), [part 3](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part3of3.zip) | 4.7 GB |
-| Original Assetto Corsa | Titirangi to Piha | **All four:** [part 1](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part1of4.zip), [part 2](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part2of4.zip), [part 3](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part3of4.zip), [part 4](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part4of4.zip) | 5.2 GB |
+| Original Assetto Corsa | Scenic Drive | **All four:** [part 1](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part1of4.zip), [part 2](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part2of4.zip), [part 3](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part3of4.zip), [part 4](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part4of4.zip) | 4.9 GB |
+| Original Assetto Corsa | Titirangi to Piha | **All four:** [part 1](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part1of4.zip), [part 2](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part2of4.zip), [part 3](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part3of4.zip), [part 4](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part4of4.zip) | 5.4 GB |
 | Original Assetto Corsa | Hampton Downs, both circuits | [HamptonDownsNZ_AssettoCorsa.zip](../../releases/latest/download/HamptonDownsNZ_AssettoCorsa.zip) | 0.3 GB |
 | Assetto Corsa EVO | Scenic Drive | [ScenicDriveNZ_EVO.zip](../../releases/latest/download/ScenicDriveNZ_EVO.zip) | 2.1 GB |
 | Assetto Corsa EVO | Titirangi to Piha | [TitirangiToPiha_EVO.zip](../../releases/latest/download/TitirangiToPiha_EVO.zip) | 2.1 GB |
@@ -110,7 +111,7 @@ The files for one game do not work in the other. Ignore *Source code* on the rel
 1. **Close the game.**
 2. **Open the game folder.** In Steam, right-click **Assetto Corsa**, then **Manage**, then **Browse local files**. You should see a folder called `content` and a file called `AssettoCorsa.exe`.
 3. **Unzip the download into that folder.** Right-click the zip, choose **Extract All**, and pick the game folder, the one that holds `content`, not `content` itself. Say **yes** if Windows asks about merging or replacing.
-4. **Scenic Drive and Titirangi to Piha: do step 3 for every part** (three and four), into the same folder.
+4. **Scenic Drive and Titirangi to Piha: do step 3 for every part** (four each), into the same folder.
 5. **Check that it is in the right place.** These folders should now exist:
    - Scenic Drive: `assettocorsa\content\tracks\scenic_drive_nz`
    - Titirangi to Piha: `assettocorsa\content\tracks\titirangi_piha`
@@ -140,7 +141,7 @@ ACECM adds the track to the game's own `content.kspkg` file and keeps a copy of 
 | Problem | Try this |
 |---|---|
 | EVO: you downloaded a track before 30 December 2026 and it did not install | Those zips lacked a small file that ACECM needs. Download the track again |
-| Original game: the track is not in the list | Look for a folder inside a folder, such as `tracks\ScenicDriveNZ_AssettoCorsa_part1of3\content\tracks`. Move `scenic_drive_nz` up so that it sits directly in `content\tracks` |
+| Original game: the track is not in the list | Look for a folder inside a folder, such as `tracks\ScenicDriveNZ_AssettoCorsa_part1of4\content\tracks`. Move `scenic_drive_nz` up so that it sits directly in `content\tracks` |
 | Original game: Scenic Drive or Titirangi to Piha does not load, or parts of the road are missing | One of the parts is missing. Unzip all of them into the same game folder again |
 | EVO: the track was there and is gone | A game update, or Steam's *Verify integrity of game files*, takes added tracks out. Close EVO and drop the zip on ACECM again |
 | EVO: ACECM cannot install the track | Close EVO completely, and check that the drive has free space |
@@ -160,8 +161,8 @@ ACECM adds the track to the game's own `content.kspkg` file and keeps a copy of 
 
 ## Known rough spots
 
-- Scenic Drive: most guard rails are within about 5 m of the real ones, a few are further out. Far trees look flat. Some side roads, plants, houses and signs are guesses.
-- Titirangi to Piha: most guard rails are within about 5 m of the real ones, a few are further out. Banks and plants are placed by eye. Houses, shops and parked cars are plain made-up shapes. Trees far away look flat. The surf does not move. Do not drive on the real beach.
+- Scenic Drive: most guard rails are within about 5 m of the real ones, a few are further out. Far trees look flat. Some side roads, plants, houses and signs are guesses. At openings such as car parks and driveways, the end of an unseen wall can stop a car that is half off the road; Titirangi to Piha has these too.
+- Titirangi to Piha: most guard rails are within about 5 m of the real ones, a few on Scenic Drive are further out. On Piha Road, banks and roadside plants are placed by eye and may be up to about 20 m out. Houses, shops and parked cars are plain made-up shapes. Trees far away look flat. The surf does not move. Do not drive on the real beach.
 - Ohakune Mountain Road: bend signs and their speeds are placed by a rule, not copied from the real ones. Guard rails hidden under trees are missing. Buildings and bridges stand where they really are, but their walls, windows and supports are made up. The snow on Mt Ruapehu is partly added. The game draws the land to about 28 km: from the ski field the plain ends there, and Mt Taranaki cannot be seen. It looks best with the view distance on Ultra (Settings, Video, Graphics, Visibility); lower settings have not been tried and may leave out part of the far view.
 - Hampton Downs: some buildings and boards are placed by eye.
 - These are game tracks, not maps. Do not judge the real road by them, and keep to the speed limit on the real one.
