@@ -17,7 +17,7 @@ Four real New Zealand places at true scale, free, for **Assetto Corsa EVO** and,
 
 ## New on 30 December 2026
 
-**A new track: Ohakune Mountain Road**, for Assetto Corsa EVO: out of the forest and up to the ski field, with Ruapehu ahead of you and, on the way down, the plain and Taranaki on the horizon.
+**A new track: Ohakune Mountain Road**, for Assetto Corsa EVO: out of the forest and up to the ski field, with Ruapehu ahead of you and, on the way down, the plain below. (Download it again if you got it before 21:30 on 30 December: the first file had dark ribbons in the sky near the start.)
 
 New versions of **Scenic Drive** and **Titirangi to Piha** for Assetto Corsa EVO:
 
@@ -71,7 +71,7 @@ Filmed in Assetto Corsa EVO, driven by the game's own driver. The red car is a M
 | | |
 |---|---|
 | ![The road through the forest](pictures/ohakune-2.jpg) | ![Above the bush line](pictures/ohakune-3.jpg) |
-| ![The plain and Taranaki from the upper road](pictures/ohakune-4.jpg) | ![The ski field at the top](pictures/ohakune-5.jpg) |
+| ![The plain from the upper road](pictures/ohakune-4.jpg) | ![The ski field at the top](pictures/ohakune-5.jpg) |
 
 *In the game: Assetto Corsa EVO.*
 
@@ -162,7 +162,7 @@ ACECM adds the track to the game's own `content.kspkg` file and keeps a copy of 
 
 - Scenic Drive: most guard rails are within about 5 m of the real ones, a few are further out. Far trees look flat. Some side roads, plants, houses and signs are guesses.
 - Titirangi to Piha: most guard rails are within about 5 m of the real ones, a few are further out. Banks and plants are placed by eye. Houses, shops and parked cars are plain made-up shapes. Trees far away look flat. The surf does not move. Do not drive on the real beach.
-- Ohakune Mountain Road: bend signs and their speeds are placed by a rule, not copied from the real ones. Guard rails hidden under trees are missing. Buildings and bridges stand where they really are, but their walls, windows and supports are made up. The snow on Mt Ruapehu is partly added. What you see more than 10 km away from the upper road, Mt Taranaki too, is a scaled-down copy of the real land. It looks best with the view distance on Ultra (Settings, Video, Graphics, Visibility); lower settings have not been tried and may leave out part of the far view.
+- Ohakune Mountain Road: bend signs and their speeds are placed by a rule, not copied from the real ones. Guard rails hidden under trees are missing. Buildings and bridges stand where they really are, but their walls, windows and supports are made up. The snow on Mt Ruapehu is partly added. The game draws the land to about 28 km: from the ski field the plain ends there, and Mt Taranaki cannot be seen. It looks best with the view distance on Ultra (Settings, Video, Graphics, Visibility); lower settings have not been tried and may leave out part of the far view.
 - Hampton Downs: some buildings and boards are placed by eye.
 - These are game tracks, not maps. Do not judge the real road by them, and keep to the speed limit on the real one.
 - EVO: after an install with ACECM the track menu shows no map and no photo. To get them, close EVO, open the track's zip, go into its `ui` folder and copy the `uiresources` folder from there into `Saved Games\ACE\mods`.
@@ -173,7 +173,7 @@ Found something wrong? Open an [issue](../../issues) with a screenshot and where
 ## Credits
 
 - Heights, laser points and aerial photos: sourced from the [LINZ Data Service](https://data.linz.govt.nz) and OpenTopography, licensed by Regional Software Holdings Limited, Auckland Council and Waikato Regional Council for reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed: thinned, smoothed, recoloured and turned into roads and land.
-- Ohakune Mountain Road: land shape, laser points and aerial photos of 2025 from the LINZ Data Service and OpenTopography ([doi.org/10.5069/G9Q23XGQ](https://doi.org/10.5069/G9Q23XGQ)), produced by Landpro and licensed by Ngā Tāngata Tiaki o Whanganui for reuse under CC BY 4.0. Photos of Mt Ruapehu, 2025-26: LINZ Data Service, produced by Woolpert and licensed by Manawatū-Whanganui LASS, CC BY 4.0. Heights past the edge of the survey: LINZ and Geographx, CC BY 4.0. Distant land: satellite imagery 2024-25 from the LINZ Data Service, licensed by Planet, CC BY 4.0, contains modified Copernicus Sentinel data; heights from Mapzen Terrain Tiles ([sources](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)). Route and side roads: OpenStreetMap contributors, through the Overture Maps Foundation. Changed: thinned, smoothed and turned into a road, land, buildings and trees; colours and light adjusted, snow added; the farthest land scaled down; cars and trees taken out of the photos.
+- Ohakune Mountain Road: land shape, laser points and aerial photos of 2025 from the LINZ Data Service and OpenTopography ([doi.org/10.5069/G9Q23XGQ](https://doi.org/10.5069/G9Q23XGQ)), produced by Landpro and licensed by Ngā Tāngata Tiaki o Whanganui for reuse under CC BY 4.0. Photos of Mt Ruapehu, 2025-26: LINZ Data Service, produced by Woolpert and licensed by Manawatū-Whanganui LASS, CC BY 4.0. Heights past the edge of the survey: LINZ and Geographx, CC BY 4.0. Distant land: satellite imagery 2024-25 from the LINZ Data Service, licensed by Planet, CC BY 4.0, contains modified Copernicus Sentinel data; heights from Mapzen Terrain Tiles ([sources](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)). Route and side roads: OpenStreetMap contributors, through the Overture Maps Foundation. Changed: thinned, smoothed and turned into a road, land, buildings and trees; colours and light adjusted, snow added; cars and trees taken out of the photos.
 - Road signs on Scenic Drive and Piha Road: Auckland Transport open data, CC BY 4.0. Pictures on the signs redrawn.
 - Roads, buildings and power poles: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, Open Database Licence.
 - Far land and cloud-free colour in the pictures and the flyover: Mapzen terrain tiles, and [Sentinel-2 cloudless 2016](https://s2maps.eu) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0.
