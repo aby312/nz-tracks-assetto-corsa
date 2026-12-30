@@ -1,11 +1,12 @@
 # New Zealand tracks for Assetto Corsa and Assetto Corsa EVO
 
-Three real New Zealand places at true scale, free, for the **original Assetto Corsa** and for **Assetto Corsa EVO**. All are beta.
+Four real New Zealand places at true scale, free, for **Assetto Corsa EVO** and, except Ohakune, for the **original Assetto Corsa**. All are beta.
 
 | Track | Layouts | Length |
 |---|---|---|
 | **Scenic Drive NZ**: the road through the Waitakere Ranges, Auckland, from Titirangi to Don Buck Road | Whole road, whole road in reverse, Ranges (the thickest bush) | 28.5 km |
 | **Titirangi to Piha**: over Scenic Drive and Piha Road to the west coast, with Lion Rock and a beach you can drive on | Whole road, whole road in reverse, Piha (the way down and the beachfront) | 27.3 km |
+| **Ohakune Mountain Road** (EVO only): from Ohakune Junction up Mt Ruapehu to the ski field at Turoa, climbing 1,000 m | Whole road uphill, whole road downhill, Alpine (the open top of the mountain, uphill) | 15.9 km |
 | **Hampton Downs NZ**: Hampton Downs Motorsport Park, Waikato | Full circuit, National circuit | 3.8 km, 2.6 km |
 
 ![Flying along Scenic Drive](pictures/scenic-drive-flyover.webp)
@@ -15,6 +16,8 @@ Three real New Zealand places at true scale, free, for the **original Assetto Co
 **Jump to:** [Videos](#videos) · [Pictures](#pictures) · [Which files do I need?](#which-files-do-i-need) · [Install: original Assetto Corsa](#install-original-assetto-corsa) · [Install: Assetto Corsa EVO](#install-assetto-corsa-evo) · [If it does not work](#if-it-does-not-work)
 
 ## New on 30 December 2026
+
+**A new track: Ohakune Mountain Road**, for Assetto Corsa EVO: out of the forest and up to the ski field, with Ruapehu ahead of you and, on the way down, the plain and Taranaki on the horizon.
 
 New versions of **Scenic Drive** and **Titirangi to Piha** for Assetto Corsa EVO:
 
@@ -61,6 +64,17 @@ Filmed in Assetto Corsa EVO, driven by the game's own driver. The red car is a M
 
 *In the game: Assetto Corsa EVO.*
 
+### Ohakune Mountain Road
+
+![Ruapehu ahead on the upper road](pictures/ohakune-1.jpg)
+
+| | |
+|---|---|
+| ![The road through the forest](pictures/ohakune-2.jpg) | ![Above the bush line](pictures/ohakune-3.jpg) |
+| ![The plain and Taranaki from the upper road](pictures/ohakune-4.jpg) | ![The ski field at the top](pictures/ohakune-5.jpg) |
+
+*In the game: Assetto Corsa EVO.*
+
 ### Hampton Downs NZ
 
 | | |
@@ -85,6 +99,7 @@ All files are on the **[latest release page](../../releases/latest)**, under *As
 | Original Assetto Corsa | Hampton Downs, both circuits | [HamptonDownsNZ_AssettoCorsa.zip](../../releases/latest/download/HamptonDownsNZ_AssettoCorsa.zip) | 0.3 GB |
 | Assetto Corsa EVO | Scenic Drive | [ScenicDriveNZ_EVO.zip](../../releases/latest/download/ScenicDriveNZ_EVO.zip) | 2.1 GB |
 | Assetto Corsa EVO | Titirangi to Piha | [TitirangiToPiha_EVO.zip](../../releases/latest/download/TitirangiToPiha_EVO.zip) | 2.1 GB |
+| Assetto Corsa EVO | Ohakune Mountain Road | [OhakuneMountainRoad_EVO.zip](../../releases/latest/download/OhakuneMountainRoad_EVO.zip) | 1.4 GB |
 | Assetto Corsa EVO | Hampton Downs, full circuit | [HamptonDownsNZ_EVO_full.zip](../../releases/latest/download/HamptonDownsNZ_EVO_full.zip) | 0.5 GB |
 | Assetto Corsa EVO | Hampton Downs, National circuit | [HamptonDownsNZ_EVO_national.zip](../../releases/latest/download/HamptonDownsNZ_EVO_national.zip) | 0.5 GB |
 
@@ -113,8 +128,8 @@ EVO has no mod folder for tracks, so a free tool puts them in: [ACECM](https://g
 1. **Close EVO.**
 2. **Get ACECM 2.2.3 or newer.** Older versions do not take these tracks. Download `ACECM.zip` from [its releases page](https://github.com/WhoaThatCombo/AC-evo-content-manager-/releases/latest), unzip it and run `ACECM.exe`. It is not signed, so Windows may warn about an unknown publisher.
 3. **Let it find the game.** It looks for EVO's Steam folder the first time it starts. If it does not find it, set the folder under **Settings**.
-4. **Drop the track's zip on the ACECM window. Do not unzip it first.** Scenic Drive and Titirangi to Piha take a few minutes.
-5. **Start EVO** and pick **Scenic Drive**, **Titirangi to Piha** or **Hampton Downs NZ** in the track list.
+4. **Drop the track's zip on the ACECM window. Do not unzip it first.** The road tracks take a few minutes.
+5. **Start EVO** and pick **Scenic Drive**, **Titirangi to Piha**, **Ohakune Mountain Road** or **Hampton Downs NZ** in the track list.
 
 ACECM adds the track to the game's own `content.kspkg` file and keeps a copy of the original first, so leave plenty of free disk space.
 
@@ -139,6 +154,7 @@ ACECM adds the track to the game's own `content.kspkg` file and keeps a copy of 
 | Scenic Drive, EVO | 4 GB, plus ACECM's copy of the game file | Mostly 55 to 75 with five cars |
 | Titirangi to Piha, original | 10 GB | Mostly 52 to 60 with three cars at 1440p |
 | Titirangi to Piha, EVO | 5 GB, plus ACECM's copy | 50 to 60 with one car at 1440p, DLSS Quality |
+| Ohakune Mountain Road, EVO | 2.7 GB, plus ACECM's copy | About 60 from the car, 35 to 60 with the trackside cameras in thick forest; one car at 1440p, DLSS Ultra Quality |
 | Hampton Downs, original | 0.7 GB | About 60. Loads in a few seconds |
 | Hampton Downs, EVO | 1 GB for each circuit, plus ACECM's copy | Over 100 |
 
@@ -146,21 +162,23 @@ ACECM adds the track to the game's own `content.kspkg` file and keeps a copy of 
 
 - Scenic Drive: most guard rails are within about 5 m of the real ones, a few are further out. Far trees look flat. Some side roads, plants, houses and signs are guesses.
 - Titirangi to Piha: most guard rails are within about 5 m of the real ones, a few are further out. Banks and plants are placed by eye. Houses, shops and parked cars are plain made-up shapes. Trees far away look flat. The surf does not move. Do not drive on the real beach.
+- Ohakune Mountain Road: bend signs and their speeds are placed by a rule, not copied from the real ones. Guard rails hidden under trees are missing. Buildings and bridges stand where they really are, but their walls, windows and supports are made up. The snow on Mt Ruapehu is partly added. What you see more than 10 km away from the upper road, Mt Taranaki too, is a scaled-down copy of the real land. It looks best with the view distance on Ultra (Settings, Video, Graphics, Visibility); lower settings have not been tried and may leave out part of the far view.
 - Hampton Downs: some buildings and boards are placed by eye.
 - These are game tracks, not maps. Do not judge the real road by them, and keep to the speed limit on the real one.
 - EVO: after an install with ACECM the track menu shows no map and no photo. To get them, close EVO, open the track's zip, go into its `ui` folder and copy the `uiresources` folder from there into `Saved Games\ACE\mods`.
-- EVO: the trackside cameras (F3) stay where they are instead of following the cars. The other cameras work.
+- EVO: the trackside cameras (F3) stay where they are instead of following the cars. They work on Ohakune Mountain Road. The other cameras work.
 
 Found something wrong? Open an [issue](../../issues) with a screenshot and where it is.
 
 ## Credits
 
 - Heights, laser points and aerial photos: sourced from the [LINZ Data Service](https://data.linz.govt.nz) and OpenTopography, licensed by Regional Software Holdings Limited, Auckland Council and Waikato Regional Council for reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed: thinned, smoothed, recoloured and turned into roads and land.
+- Ohakune Mountain Road: land shape, laser points and aerial photos of 2025 from the LINZ Data Service and OpenTopography ([doi.org/10.5069/G9Q23XGQ](https://doi.org/10.5069/G9Q23XGQ)), produced by Landpro and licensed by Ngā Tāngata Tiaki o Whanganui for reuse under CC BY 4.0. Photos of Mt Ruapehu, 2025-26: LINZ Data Service, produced by Woolpert and licensed by Manawatū-Whanganui LASS, CC BY 4.0. Heights past the edge of the survey: LINZ and Geographx, CC BY 4.0. Distant land: satellite imagery 2024-25 from the LINZ Data Service, licensed by Planet, CC BY 4.0, contains modified Copernicus Sentinel data; heights from Mapzen Terrain Tiles ([sources](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)). Route and side roads: OpenStreetMap contributors, through the Overture Maps Foundation. Changed: thinned, smoothed and turned into a road, land, buildings and trees; colours and light adjusted, snow added; the farthest land scaled down; cars and trees taken out of the photos.
 - Road signs on Scenic Drive and Piha Road: Auckland Transport open data, CC BY 4.0. Pictures on the signs redrawn.
 - Roads, buildings and power poles: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, Open Database Licence.
 - Far land and cloud-free colour in the pictures and the flyover: Mapzen terrain tiles, and [Sentinel-2 cloudless 2016](https://s2maps.eu) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0.
 - Ground, bark, plant and sky pictures: [Poly Haven](https://polyhaven.com) and [ambientCG](https://ambientcg.com), CC0.
 
-Names and logos on signs belong to their owners and are there because the real places have them. Not made, approved or sponsored by Hampton Downs Motorsport Park, any company shown, McMurtry Automotive, Kunos Simulazioni, the councils, Auckland Transport or LINZ.
+Names and logos on signs belong to their owners and are there because the real places have them. Not made, approved or sponsored by Hampton Downs Motorsport Park, the ski field at Tūroa, any company shown, McMurtry Automotive, Kunos Simulazioni, the councils, Auckland Transport or LINZ.
 
 Free to use and share. Please do not sell it.
