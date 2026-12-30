@@ -1,6 +1,6 @@
 # NZ tracks for Assetto Corsa and AC EVO
 
-Real New Zealand roads at full scale, built from laser survey data. Free. Still beta.
+Real New Zealand roads I've built at full scale from laser survey data. Free. Still beta.
 
 | Track | Layouts | Length | Game |
 |---|---|---|---|
@@ -17,7 +17,7 @@ Real New Zealand roads at full scale, built from laser survey data. Free. Still 
 
 ## Videos
 
-Click for the full drive. The game's AI is driving our own Spéirling, which isn't in the downloads.
+Click for the full drive. That's the game's AI driving a Spéirling I made. The car isn't in the downloads.
 
 | | |
 |---|---|
@@ -46,7 +46,7 @@ AC files don't work in EVO, or the other way round. Once installed, the road tra
 ## Install
 
 **EVO**
-1. Get [ACECM](https://github.com/WhoaThatCombo/AC-evo-content-manager-/releases/latest) 2.2.3 or newer. It's free and not ours.
+1. Get [ACECM](https://github.com/WhoaThatCombo/AC-evo-content-manager-/releases/latest) 2.2.3 or newer. It's free, and someone else made it.
 2. Close EVO.
 3. Drop the zip on ACECM. Don't unzip it. Big tracks take a few minutes.
 
@@ -62,7 +62,7 @@ AC files don't work in EVO, or the other way round. Once installed, the road tra
 - **AC road missing or won't load:** you're missing a part. Unzip all four again.
 - **No map or photo in EVO's menu:** copy `ui\uiresources` from the zip into `Saved Games\ACE\mods`.
 
-Anything else, open an [issue](../../issues) with a screenshot.
+Anything else, open an [issue](../../issues) with a screenshot and I'll have a look.
 
 ## Known issues
 
@@ -70,7 +70,7 @@ Anything else, open an [issue](../../issues) with a screenshot.
 - Scenic Drive and Piha: by car parks and driveways you can still hit the end of an invisible wall if you're half off the road.
 - Some guard rails, signs, buildings and plants are guesses.
 - Ohakune: no Mt Taranaki, as the game stops drawing at about 28 km. Leave view distance on Ultra.
-- EVO runs at about 50 to 60 fps on our 12 GB card at 1440p. Hampton Downs is over 100.
+- EVO runs at about 50 to 60 fps on my 12 GB card at 1440p. Hampton Downs is over 100.
 
 Don't use these to learn the real roads.
 
