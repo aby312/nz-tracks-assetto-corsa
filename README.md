@@ -17,7 +17,7 @@ Four real New Zealand places at true scale, free, for **Assetto Corsa EVO** and,
 
 ## New on 30 December 2026
 
-**A new track: Ohakune Mountain Road**, for Assetto Corsa EVO: out of the forest and up to the ski field, with Ruapehu ahead of you and, on the way down, the plain below. (Download it again if you got it before 21:30 on 30 December: the first file had dark ribbons in the sky near the start.)
+**A new track: Ohakune Mountain Road**, for Assetto Corsa EVO: out of the forest and up to the ski field, with Ruapehu ahead of you and, on the way down, the plain below. (Download it again if you got it before 23:00 on 30 December: road signs, guard rails and the long concrete barrier near the top now stand where films of the real road show them, and the first file had dark ribbons in the sky.)
 
 New versions of **Scenic Drive** and **Titirangi to Piha**, for both games:
 
@@ -163,7 +163,7 @@ ACECM adds the track to the game's own `content.kspkg` file and keeps a copy of 
 
 - Scenic Drive: most guard rails are within about 5 m of the real ones, a few are further out. Far trees look flat. Some side roads, plants, houses and signs are guesses. At openings such as car parks and driveways, the end of an unseen wall can stop a car that is half off the road; Titirangi to Piha has these too.
 - Titirangi to Piha: most guard rails are within about 5 m of the real ones, a few on Scenic Drive are further out. On Piha Road, banks and roadside plants are placed by eye and may be up to about 20 m out. Houses, shops and parked cars are plain made-up shapes. Trees far away look flat. The surf does not move. Do not drive on the real beach.
-- Ohakune Mountain Road: bend signs and their speeds are placed by a rule, not copied from the real ones. Guard rails hidden under trees are missing. Buildings and bridges stand where they really are, but their walls, windows and supports are made up. The snow on Mt Ruapehu is partly added. The game draws the land to about 28 km: from the ski field the plain ends there, and Mt Taranaki cannot be seen. It looks best with the view distance on Ultra (Settings, Video, Graphics, Visibility); lower settings have not been tried and may leave out part of the far view.
+- Ohakune Mountain Road: road signs, guard rails and the concrete barrier stand where two films of the real road show them, to about 15 m; two signs could not be read and are guesses. Buildings and bridges stand where they really are, but their walls, windows and supports are made up. The snow on Mt Ruapehu is partly added. The game draws the land to about 28 km: from the ski field the plain ends there, and Mt Taranaki cannot be seen. It looks best with the view distance on Ultra (Settings, Video, Graphics, Visibility); lower settings have not been tried and may leave out part of the far view.
 - Hampton Downs: some buildings and boards are placed by eye.
 - These are game tracks, not maps. Do not judge the real road by them, and keep to the speed limit on the real one.
 - EVO: after an install with ACECM the track menu shows no map and no photo. To get them, close EVO, open the track's zip, go into its `ui` folder and copy the `uiresources` folder from there into `Saved Games\ACE\mods`.
