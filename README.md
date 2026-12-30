@@ -8,13 +8,13 @@ True-scale New Zealand mods I've built from LINZ survey data for **Assetto Corsa
 | **Titirangi to Piha**: Scenic Drive and Piha Rd to the west coast | Full road, Reverse, Piha (the way down and the beachfront) | 27.3 km | AC, EVO |
 | **Ohakune Mountain Road**: up Mt Ruapehu to the Tūroa ski field | Uphill, Downhill, Alpine (the open top section) | 15.9 km | EVO |
 | **Hampton Downs NZ**: Hampton Downs Motorsport Park, Waikato | Full circuit, National circuit | 3.8 km, 2.6 km | AC, EVO |
-| **Spaghetti Junction (alpha)**: Auckland's motorway junction, every ramp and tunnel | Freeroam, Grafton Drift | 46 km of road, 1 km drift loop | EVO |
+| **Spaghetti Junction (alpha)**: Auckland's motorway junction, every ramp and tunnel | Freeroam, Grafton Drift | 46 km of road, 1 km drift loop | AC, EVO |
 
 ![Flying along Scenic Drive](pictures/scenic-drive-flyover.webp)
 
 *Flyover render built from the same LINZ survey data. [Higher-res MP4](../../releases/latest/download/ScenicDriveNZ_flyover.mp4)*
 
-**31 December 2026:** Spaghetti Junction is new, as an alpha for EVO. All the other EVO tracks have new versions with working trackside cameras (`F3`), and Hampton Downs has a new version for both games. If you got yours before today, grab them again.
+**31 December 2026:** Spaghetti Junction is new, as an alpha for both games. All the other EVO tracks have new versions with working trackside cameras (`F3`), and Hampton Downs has a new version for both games. If you got yours before today, grab them again.
 
 Jump to: [Videos](#videos) · [Screenshots](#screenshots) · [Downloads](#downloads) · [Install: Assetto Corsa](#install-assetto-corsa) · [Install: Assetto Corsa EVO](#install-assetto-corsa-evo) · [Troubleshooting](#troubleshooting)
 
@@ -88,6 +88,7 @@ Click a file, or grab them from the **[latest release](../../releases/latest)** 
 | Assetto Corsa | Scenic Drive | All 4 parts: [part 1](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part1of4.zip), [part 2](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part2of4.zip), [part 3](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part3of4.zip), [part 4](../../releases/latest/download/ScenicDriveNZ_AssettoCorsa_part4of4.zip) | 4.9 GB |
 | Assetto Corsa | Titirangi to Piha | All 4 parts: [part 1](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part1of4.zip), [part 2](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part2of4.zip), [part 3](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part3of4.zip), [part 4](../../releases/latest/download/TitirangiToPiha_AssettoCorsa_part4of4.zip) | 5.4 GB |
 | Assetto Corsa | Hampton Downs (both layouts) | [HamptonDownsNZ_AssettoCorsa.zip](../../releases/latest/download/HamptonDownsNZ_AssettoCorsa.zip) | 0.4 GB |
+| Assetto Corsa | Spaghetti Junction (alpha, both layouts) | [SpaghettiJunctionNZ_AssettoCorsa.zip](../../releases/latest/download/SpaghettiJunctionNZ_AssettoCorsa.zip) | 0.2 GB |
 | Assetto Corsa EVO | Scenic Drive | [ScenicDriveNZ_EVO.zip](../../releases/latest/download/ScenicDriveNZ_EVO.zip) | 2.1 GB |
 | Assetto Corsa EVO | Titirangi to Piha | [TitirangiToPiha_EVO.zip](../../releases/latest/download/TitirangiToPiha_EVO.zip) | 2.1 GB |
 | Assetto Corsa EVO | Ohakune Mountain Road | [OhakuneMountainRoad_EVO.zip](../../releases/latest/download/OhakuneMountainRoad_EVO.zip) | 1.4 GB |
@@ -107,9 +108,10 @@ AC and AC EVO builds aren't interchangeable. Ignore the `Source code` zips on th
    * Scenic Drive: `assettocorsa\content\tracks\scenic_drive_nz`
    * Titirangi to Piha: `assettocorsa\content\tracks\titirangi_piha`
    * Hampton Downs: `assettocorsa\content\tracks\hampton_downs_nz` and `assettocorsa\content\tracks\hampton_national`
+   * Spaghetti Junction: `assettocorsa\content\tracks\spaghetti_nz`
 6. Launch the game and pick the track.
 
-**Using Content Manager?** Drag `HamptonDownsNZ_AssettoCorsa.zip` onto the CM window and hit Install. Extract the other two by hand as above, since they come in parts.
+**Using Content Manager?** Drag the Hampton Downs or Spaghetti Junction zip onto the CM window and hit Install. Extract the other two by hand as above, since they come in parts.
 
 **To uninstall:** delete the track folder from `content\tracks`.
 
@@ -151,6 +153,7 @@ On my 12 GB GPU:
 | Ohakune (EVO) | 2.7 GB + ACECM backup | ~60 FPS, lower on trackside cameras in the forest |
 | Hampton Downs (AC) | 0.7 GB | ~60 FPS, loads in a few seconds |
 | Hampton Downs (EVO) | 1 GB per layout + ACECM backup | 100+ FPS |
+| Spaghetti Junction (AC) | 0.3 GB | ~60 FPS (11 cars) |
 | Spaghetti Junction (EVO) | 2.5 GB + ACECM backup | ~60 FPS (11 cars) |
 
 ## Known Issues
@@ -158,7 +161,7 @@ On my 12 GB GPU:
 * **Scenic Drive and Piha:** invisible walls beside the road keep you on it. In the original game you can still hit the end of one by car parks and driveways. Guardrails are within about 5 m of the real ones. Distant trees are flat, and some side roads, houses, plants and signs are approximated. On Piha Rd the banks and roadside plants are placed by eye, and about 11 warning signs are missing.
 * **Ohakune:** signs, rails and the concrete barrier are placed from films of the real road, to about 15 m. You can't see Mt Taranaki, as the game stops drawing at about 28 km. Leave view distance on Ultra.
 * **Hampton Downs:** some trackside buildings and sponsor boards are placed by eye.
-* **Spaghetti Junction:** rough. Small bumps, some walls poke into the lane edge, and no pit stops in Freeroam. The turnarounds, sign positions and building fronts are made up.
+* **Spaghetti Junction:** rough. Small bumps, some walls poke into the lane edge, and no pit stops in Freeroam. The turnarounds, sign positions and building fronts are made up. In the original game, Grafton Drift takes up to 7 cars.
 * **AC EVO:** the short Ranges and Piha layouts have no trackside cameras (`F3`).
 
 Spot a bug or a weird bump? Open an [issue](../../issues) with a screenshot and rough location.
