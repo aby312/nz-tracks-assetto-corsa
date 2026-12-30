@@ -14,7 +14,7 @@ True-scale New Zealand mods I've built from LINZ survey data for **Assetto Corsa
 
 *Flyover render built from the same LINZ survey data. [Higher-res MP4](../../releases/latest/download/ScenicDriveNZ_flyover.mp4)*
 
-**31 December 2026:** Spaghetti Junction is new, as an alpha for both games, and Ohakune is now out for the original Assetto Corsa too. All the other EVO tracks have new versions with working trackside cameras (`F3`), and Hampton Downs has a new version for both games. If you got yours before today, grab them again.
+**31 December 2026:** Spaghetti Junction is new, as an alpha for both games, and Ohakune is now out for the original Assetto Corsa too. All the other EVO tracks have new versions with working trackside cameras (`F3`), and Hampton Downs and Scenic Drive have new versions for both games. If you got yours before today, grab them again.
 
 Jump to: [Videos](#videos) · [Screenshots](#screenshots) · [Downloads](#downloads) · [Install: Assetto Corsa](#install-assetto-corsa) · [Install: Assetto Corsa EVO](#install-assetto-corsa-evo) · [Troubleshooting](#troubleshooting)
 
@@ -161,7 +161,7 @@ On my 12 GB GPU:
 
 ## Known Issues
 
-* **Scenic Drive and Piha:** invisible walls beside the road keep you on it. In the original game you can still hit the end of one by car parks and driveways. Guardrails are within about 5 m of the real ones. Distant trees are flat, and some side roads, houses, plants and signs are approximated. On Piha Rd the banks and roadside plants are placed by eye, and about 11 warning signs are missing.
+* **Scenic Drive and Piha:** invisible walls beside the road keep you on it. In the original game, running wide by a car park or driveway can still clip the angled end of one. Guardrails are within about 5 m of the real ones. Distant trees are flat, and some side roads, houses, plants and signs are approximated. On Piha Rd the banks and roadside plants are placed by eye, and about 11 warning signs are missing.
 * **Ohakune:** signs, rails and the concrete barrier are placed from films of the real road, to about 15 m. You can't see Mt Taranaki, as the game stops drawing at about 28 km. Leave view distance on Ultra.
 * **Hampton Downs:** some trackside buildings and sponsor boards are placed by eye.
 * **Spaghetti Junction:** rough. Small bumps, some walls poke into the lane edge, and no pit stops in Freeroam. The turnarounds, sign positions and building fronts are made up. In the original game, Grafton Drift takes up to 7 cars.
