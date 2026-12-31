@@ -25,11 +25,11 @@ Click for the full drive. That's EVO's AI driving a Spéirling I made. It's in t
 | | |
 |---|---|
 | [![Scenic Drive](pictures/scenic-drive-lap.webp)](../../releases/latest/download/ScenicDriveNZ_EVO_drive.mp4) | [![Titirangi to Piha](pictures/titirangi-piha-lap.webp)](../../releases/latest/download/TitirangiToPiha_EVO_drive.mp4) |
-| Scenic Drive, 8:36 | Titirangi to Piha, 8:27 |
+| Scenic Drive, 8:26 | Titirangi to Piha, 8:16 |
 | [![Hampton Downs](pictures/hampton-downs-lap.webp)](../../releases/latest/download/HamptonDownsNZ_EVO_lap.mp4) | [![Hampton Downs National](pictures/hampton-national-lap.webp)](../../releases/latest/download/HamptonDownsNational_EVO_lap.mp4) |
 | Hampton Downs, 1:19.2 | Hampton Downs National, 0:53.4 |
-| [![Ohakune Mountain Road](pictures/ohakune-lap.webp)](../../releases/latest/download/OhakuneMountainRoad_EVO_drive.mp4) | |
-| Ohakune Mountain Road, 4:26 | |
+| [![Ohakune Mountain Road](pictures/ohakune-lap.webp)](../../releases/latest/download/OhakuneMountainRoad_EVO_drive.mp4) | [![Spaghetti Junction](pictures/spaghetti-junction-lap.webp)](../../releases/latest/download/SpaghettiJunctionNZ_EVO_drive.mp4) |
+| Ohakune Mountain Road, 4:26 | Spaghetti Junction, 4:01 |
 
 ## Screenshots
 
@@ -42,7 +42,7 @@ Click for the full drive. That's EVO's AI driving a Spéirling I made. It's in t
 | ![A 35 km/h bend with agapanthus beside the road](pictures/scenic-drive-bend.jpg) | ![Tree ferns on a bend](pictures/scenic-drive-tree-ferns.jpg) |
 | ![A tight bend beside a low concrete wall](pictures/scenic-drive-wall-bend.jpg) | ![The road through the Ranges, from the air](pictures/scenic-drive-ranges-from-the-air.jpg) |
 
-![Scenic Drive in Assetto Corsa EVO](pictures/scenic-drive-in-evo.jpg)
+![Agapanthus beside the road](pictures/scenic-drive-in-evo.jpg)
 
 *In-game (Assetto Corsa EVO)*
 
@@ -61,8 +61,19 @@ Click for the full drive. That's EVO's AI driving a Spéirling I made. It's in t
 
 | | |
 |---|---|
-| ![Leaving the forest, with the plain behind](pictures/ohakune-2.jpg) | ![The long concrete barrier near the top](pictures/ohakune-3.jpg) |
-| ![The end of the forest, with Ruapehu ahead](pictures/ohakune-4.jpg) | ![A bend among the boulders](pictures/ohakune-5.jpg) |
+| ![Near the top, with the plain behind](pictures/ohakune-2.jpg) | ![The long concrete barrier near the top](pictures/ohakune-3.jpg) |
+| ![Leaving the forest, with Ruapehu ahead](pictures/ohakune-4.jpg) | ![A bend among the boulders](pictures/ohakune-5.jpg) |
+
+*In-game (Assetto Corsa EVO)*
+
+### Spaghetti Junction
+
+![The Sky Tower from the motorway](pictures/spaghetti-1.jpg)
+
+| | |
+|---|---|
+| ![The tunnel](pictures/spaghetti-2.jpg) | ![Flyovers over the motorway](pictures/spaghetti-3.jpg) |
+| ![Under a bridge](pictures/spaghetti-4.jpg) | ![A ramp under the flyover](pictures/spaghetti-5.jpg) |
 
 *In-game (Assetto Corsa EVO)*
 
