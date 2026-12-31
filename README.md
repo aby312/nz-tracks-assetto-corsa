@@ -14,7 +14,7 @@ True-scale New Zealand mods I've built from LINZ survey data for **Assetto Corsa
 
 *Flyover render built from the same LINZ survey data. [Higher-res MP4](../../releases/latest/download/ScenicDriveNZ_flyover.mp4)*
 
-**31 December 2026:** Spaghetti Junction is new, as an alpha for both games, and Ohakune is now out for the original Assetto Corsa too. All the other EVO tracks have new versions with working trackside cameras (`F3`), and Hampton Downs and Scenic Drive have new versions for both games. Hampton Downs also got a complete makeover: grass, tarmac, kerbs, barriers, fences and trees. If you got yours before today, grab them again.
+**31 December 2026:** Spaghetti Junction is new, as an alpha for both games, and Ohakune is now out for the original Assetto Corsa too. All the other EVO tracks have new versions with working trackside cameras (`F3`), and Hampton Downs, Scenic Drive and Piha have new versions for both games. Hampton Downs also got a complete makeover: grass, tarmac, kerbs, barriers, fences and trees. If you got yours before today, grab them again.
 
 Jump to: [Videos](#videos) · [Screenshots](#screenshots) · [Downloads](#downloads) · [Install: Assetto Corsa](#install-assetto-corsa) · [Install: Assetto Corsa EVO](#install-assetto-corsa-evo) · [Troubleshooting](#troubleshooting)
 
