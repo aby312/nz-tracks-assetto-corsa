@@ -20,7 +20,7 @@ Jump to: [Videos](#videos) · [Screenshots](#screenshots) · [Downloads](#downlo
 
 ## Videos
 
-Click for the full drive. That's EVO's AI driving a Spéirling I made. The car isn't in the downloads.
+Click for the full drive. That's EVO's AI driving a Spéirling I made. It's in the [downloads](#downloads) too.
 
 | | |
 |---|---|
@@ -96,6 +96,7 @@ Click a file, or grab them from the **[latest release](../../releases/latest)** 
 | Assetto Corsa EVO | Hampton Downs (Full) | [HamptonDownsNZ_EVO_full.zip](../../releases/latest/download/HamptonDownsNZ_EVO_full.zip) | 0.6 GB |
 | Assetto Corsa EVO | Hampton Downs (National) | [HamptonDownsNZ_EVO_national.zip](../../releases/latest/download/HamptonDownsNZ_EVO_national.zip) | 0.6 GB |
 | Assetto Corsa EVO | Spaghetti Junction (alpha) | [SpaghettiJunctionNZ_EVO.zip](../../releases/latest/download/SpaghettiJunctionNZ_EVO.zip) | 0.8 GB |
+| Assetto Corsa EVO | Spéirling PURE (car, alpha) | [SpeirlingPURE_EVO.zip](../../releases/latest/download/SpeirlingPURE_EVO.zip) | 20 MB |
 
 AC and AC EVO builds aren't interchangeable. Ignore the `Source code` zips on the release page, they're just this page.
 
@@ -131,6 +132,8 @@ AC EVO doesn't have a mods folder for tracks yet, so you'll need **[ACECM](https
 
 **To uninstall:** remove the track from ACECM's library.
 
+**The car** doesn't need ACECM: unzip it and copy `fantail.kspkg` and `fantail.json` into `Saved Games\ACE\mods`.
+
 ## Troubleshooting
 
 | Problem | Fix |
@@ -165,6 +168,7 @@ On my 12 GB GPU:
 * **Ohakune:** signs, rails and the concrete barrier are placed from films of the real road, to about 15 m. You can't see Mt Taranaki, as the game stops drawing at about 28 km. Leave view distance on Ultra.
 * **Hampton Downs:** some trackside buildings and sponsor boards are placed by eye.
 * **Spaghetti Junction:** rough. Small bumps, some walls poke into the lane edge, and no pit stops in Freeroam. The turnarounds, sign positions and building fronts are made up. In the original game, Grafton Drift takes up to 7 cars.
+* **Spéirling PURE:** an unofficial fan-made car with no sound of its own yet, and only in red. Power, weight and fan force are McMurtry's published figures, the rest is my estimate.
 * **AC EVO:** the short Ranges and Piha layouts have no trackside cameras (`F3`).
 
 Spot a bug or a weird bump? Open an [issue](../../issues) with a screenshot and rough location.
