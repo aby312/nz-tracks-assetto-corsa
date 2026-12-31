@@ -29,7 +29,7 @@ Click for the full drive. That's EVO's AI driving a Spéirling I made. The car i
 | [![Hampton Downs](pictures/hampton-downs-lap.webp)](../../releases/latest/download/HamptonDownsNZ_EVO_lap.mp4) | [![Hampton Downs National](pictures/hampton-national-lap.webp)](../../releases/latest/download/HamptonDownsNational_EVO_lap.mp4) |
 | Hampton Downs, 1:21.8 | Hampton Downs National, 0:54.8 |
 | [![Ohakune Mountain Road](pictures/ohakune-lap.webp)](../../releases/latest/download/OhakuneMountainRoad_EVO_drive.mp4) | |
-| Ohakune Mountain Road, 4:29 | |
+| Ohakune Mountain Road, 4:26 | |
 
 ## Screenshots
 
