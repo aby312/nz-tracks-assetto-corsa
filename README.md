@@ -27,7 +27,7 @@ Click for the full drive. That's EVO's AI driving a Spéirling I made. It's in t
 | [![Scenic Drive](pictures/scenic-drive-lap.webp)](../../releases/latest/download/ScenicDriveNZ_EVO_drive.mp4) | [![Titirangi to Piha](pictures/titirangi-piha-lap.webp)](../../releases/latest/download/TitirangiToPiha_EVO_drive.mp4) |
 | Scenic Drive, 8:36 | Titirangi to Piha, 8:27 |
 | [![Hampton Downs](pictures/hampton-downs-lap.webp)](../../releases/latest/download/HamptonDownsNZ_EVO_lap.mp4) | [![Hampton Downs National](pictures/hampton-national-lap.webp)](../../releases/latest/download/HamptonDownsNational_EVO_lap.mp4) |
-| Hampton Downs, 1:21.8 | Hampton Downs National, 0:54.8 |
+| Hampton Downs, 1:19.2 | Hampton Downs National, 0:53.4 |
 | [![Ohakune Mountain Road](pictures/ohakune-lap.webp)](../../releases/latest/download/OhakuneMountainRoad_EVO_drive.mp4) | |
 | Ohakune Mountain Road, 4:26 | |
 
@@ -71,9 +71,9 @@ Click for the full drive. That's EVO's AI driving a Spéirling I made. It's in t
 | | |
 |---|---|
 | ![The hairpin](pictures/hampton-downs-hairpin.jpg) | ![The footbridge](pictures/hampton-downs-bridge.jpg) |
-| ![The start grid](pictures/hampton-downs-grid.jpg) | ![The pit garages](pictures/hampton-downs-garages.jpg) |
+| ![The start grid](pictures/hampton-downs-grid.jpg) | ![The pit straight](pictures/hampton-downs-garages.jpg) |
 
-![Hampton Downs in Assetto Corsa EVO](pictures/hampton-downs-in-evo.jpg)
+![The run up to the pit straight](pictures/hampton-downs-in-evo.jpg)
 
 *In-game (Assetto Corsa EVO)*
 
